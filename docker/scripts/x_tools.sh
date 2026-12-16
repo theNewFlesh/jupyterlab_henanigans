@@ -263,9 +263,9 @@ _x_build () {
         $CONFIG_DIR/build.yaml \
         --groups base,$1;
     exit_code=`_x_resolve_exit_code $exit_code $?`;
-    _x_gen_pyproject $1 > $BUILD_DIR/repo/pyproject.toml;
+    _x_gen_pyproject $1 > $BUILD_DIR/jupyterlab_henanigans/pyproject.toml;
     exit_code=`_x_resolve_exit_code $exit_code $?`;
-    touch $BUILD_DIR/repo/$REPO_SNAKE_CASE/py.typed;
+    touch $BUILD_DIR/jupyterlab_henanigans/$REPO_SNAKE_CASE/py.typed;
     return $exit_code;
 }
 
@@ -288,13 +288,13 @@ _x_build_show_package () {
 }
 
 x_build_package () {
-    # Generate pip package of repo in $HOME/build/repo
+    # Generate pip package of repo in $HOME/build/jupyterlab_henanigans
     x_env_activate_dev;
     x_build_prod;
-    cd $BUILD_DIR/repo;
+    cd $BUILD_DIR/jupyterlab_henanigans;
     echo "${CYAN2}BUILDING PIP PACKAGE${CLEAR}\n";
     pdm build --dest $BUILD_DIR/dist -v;
-    rm -rf $BUILD_DIR/repo/build;
+    rm -rf $BUILD_DIR/jupyterlab_henanigans/build;
     _x_build_show_package;
 }
 
