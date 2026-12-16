@@ -265,7 +265,6 @@ _x_build () {
     exit_code=`_x_resolve_exit_code $exit_code $?`;
     _x_gen_pyproject $1 > $BUILD_DIR/jupyterlab_henanigans/pyproject.toml;
     exit_code=`_x_resolve_exit_code $exit_code $?`;
-    touch $BUILD_DIR/jupyterlab_henanigans/$REPO_SNAKE_CASE/py.typed;
     return $exit_code;
 }
 

@@ -20,7 +20,6 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
-    "Typing :: Typed",
 ]
 requires-python = ">=3.13"
 dependencies = []
@@ -110,10 +109,6 @@ ignore = [
 docstring-quotes = "single"
 inline-quotes = "single"
 
-[[tool.pdm.source]]
-name = "testpypi"
-url = "https://test.pypi.org/simple"
-
 [tool.uv]
 cache-dir = "/home/ubuntu/pdm/cache"
 
@@ -167,7 +162,6 @@ exclude = [
 
 [tool.hatch.build.targets.wheel.shared-data]
 "jupyterlab_henanigans/labextension" = "share/jupyter/labextensions/jupyterlab_henanigans"
-"install.json" = "share/jupyter/labextensions/jupyterlab_henanigans/install.json"
 
 [tool.hatch.build.hooks.jupyter-builder]
 dependencies = [
