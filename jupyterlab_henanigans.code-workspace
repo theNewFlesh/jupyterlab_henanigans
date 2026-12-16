@@ -1,6 +1,7 @@
 {
     "folders": [{"path": "./"}],
     "settings": {
+        "chat.agentsControl.enabled": "hidden",
         "debug.allowBreakpointsEverywhere": true,
         "editor.rulers": [80, 100],
         "editor.defaultFormatter": "charliermarsh.ruff",
@@ -9,6 +10,8 @@
         "mypy.targets": ["python"],
         "python.analysis.autoImportCompletions": true,
         "python.languageServer": "Pylance",
+        "python.testing.autoTestDiscoverOnSavePattern": "**/*_test.py",
+        "python.testing.autoTestDiscoverOnSaveEnabled": false,
         "python.testing.pytestArgs": ["-c=docker/config/pyproject.toml"],
         "python.testing.pytestEnabled": true,
         "python.testing.unittestEnabled": false,
@@ -25,7 +28,7 @@
         "terminal.integrated.defaultProfile.linux": "zsh",
         "terminal.integrated.defaultProfile.osx": "zsh",
         "testExplorer.codeLens": true,
-        "todo-tree.filtering.excludeGlobs": [
+        "better-todo-tree.filtering.excludeGlobs": [
             "**/docs/**/*.*",
             "**/public/**/*.*",
         ],
