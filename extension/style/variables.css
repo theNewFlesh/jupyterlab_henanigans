@@ -356,7 +356,7 @@
 
     /*--jp-SideBar-background: var(--he-grey1);*/
     --jp-main-dock-panel-background: var(--he-grey1);
-    /* --jp-sidebar-min-width: 10px; */
+    --jp-sidebar-min-width: 250px;
 
     /* SEARCH-DIALOG--------------------------------------------------------- */
     /* --jp-search-selected-match-background-color: var(--he-grey1); */
